@@ -8,9 +8,7 @@ codes offline, and copy them without leaving your terminal.
 
 ## Demo
 
-[![RatOTP dashboard with sample accounts and a live verification code](docs/demo.png)](docs/demo.mp4)
-
-**[Watch the demo](docs/demo.mp4)** — click the preview above.
+![RatOTP demo: unlocking the vault, adding an account, and copying a live verification code](docs/demo.gif)
 
 ## Features
 
