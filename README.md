@@ -25,16 +25,24 @@ codes offline, and copy them without leaving your terminal.
 
 ## Installation
 
-### Build and install from source
+### Install from crates.io (recommended)
 
-Install a current stable Rust toolchain with [rustup](https://rustup.rs/).
-Clone the repository and install:
+With [rustup](https://rustup.rs/) or another current stable Rust toolchain:
 
 ```sh
-git clone https://github.com/hellblazeerr/ratotp.git
-cd ratotp
-cargo install --path . --locked
+cargo install ratotp
 ```
+
+No repository cloning or separate Rust project is needed. You can also pin the
+currently published version explicitly:
+
+```sh
+cargo install ratotp@0.1.0
+```
+
+To use your published lockfile, use `cargo install ratotp --locked`.
+For faster rebuilds on a machine with more than one CPU core, use
+`cargo install ratotp -j4` (or choose a different job count).
 
 This builds an optimized binary and installs it into Cargo's binary directory
 (normally `~/.cargo/bin`). Start it from any directory:
@@ -52,7 +60,20 @@ export PATH="${CARGO_HOME:-$HOME/.cargo}/bin:$PATH"
 
 Add that line to `~/.bashrc` or `~/.zshrc` to keep it across terminal sessions.
 
-### Build without installing
+### Clone and install from source
+
+```sh
+git clone https://github.com/hellblazeerr/ratotp.git
+cd ratotp
+cargo install --path . --locked
+```
+
+This also installs an optimized `ratotp` binary into Cargo's binary directory.
+Building from source requires access to the cloned repository.
+
+#### Build without installing
+
+From the repository directory:
 
 ```sh
 cargo build --release --locked
@@ -61,7 +82,13 @@ cargo build --release --locked
 
 ### Update or uninstall
 
-After updating the source, reinstall:
+Reinstall the newest published crates.io release:
+
+```sh
+cargo install ratotp --force
+```
+
+From a local checkout, rebuild and reinstall your checked-out source instead:
 
 ```sh
 cargo install --path . --locked --force
