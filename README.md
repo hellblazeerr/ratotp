@@ -6,6 +6,12 @@ A local-first TOTP authenticator written in Rust with [Ratatui](https://ratatui.
 and Crossterm. Store your accounts in an encrypted vault, generate verification
 codes offline, and copy them without leaving your terminal.
 
+## Demo
+
+[![RatOTP dashboard with sample accounts and a live verification code](docs/demo.png)](docs/demo.mp4)
+
+**[Watch the demo](docs/demo.mp4)** — click the preview above.
+
 ## Features
 
 - **Encrypted vault** — master-password protection with Argon2id and XChaCha20-Poly1305.
@@ -24,9 +30,11 @@ codes offline, and copy them without leaving your terminal.
 ### Build and install from source
 
 Install a current stable Rust toolchain with [rustup](https://rustup.rs/).
-From this project's directory:
+Clone the repository and install:
 
 ```sh
+git clone https://github.com/abhishekdotapp/ratotp.git
+cd ratotp
 cargo install --path . --locked
 ```
 
