@@ -434,3 +434,7 @@ are welcome.
   master passwords, or vault files in a public report.
 - Keep changes focused and run formatting, Clippy, and tests before submitting.
 - Explain changes to the vault format or cryptographic behavior explicitly.
+
+## License
+
+Released under the [MIT License](LICENSE). Copyright © 2026 Constantine.
