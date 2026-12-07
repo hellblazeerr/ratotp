@@ -1,0 +1,8 @@
+/target
+
+# Local encrypted vaults, snapshots, and private theme preferences
+vault.bin
+vault.lock
+*.backups/
+/theme
+/custom-theme.json

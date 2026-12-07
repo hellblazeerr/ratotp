@@ -1,0 +1,30 @@
+{
+  "themes": [
+    {
+      "name": "Ocean",
+      "colors": {
+        "bg": "#101820",
+        "panel": "#18232E",
+        "border": "#364B60",
+        "text": "#E5EDF5",
+        "muted": "#9EADBE",
+        "accent": "#7DD3FC",
+        "warning": "#FBBF24",
+        "selection": "#25435A"
+      }
+    },
+    {
+      "name": "Forest",
+      "colors": {
+        "bg": "#111B16",
+        "panel": "#19271F",
+        "border": "#3A5142",
+        "text": "#E2EDE5",
+        "muted": "#A1B5A7",
+        "accent": "#8ED6A5",
+        "warning": "#F0C674",
+        "selection": "#2B4936"
+      }
+    }
+  ]
+}
