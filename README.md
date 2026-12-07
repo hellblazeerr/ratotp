@@ -33,7 +33,7 @@ Install a current stable Rust toolchain with [rustup](https://rustup.rs/).
 Clone the repository and install:
 
 ```sh
-git clone https://github.com/abhishekdotapp/ratotp.git
+git clone https://github.com/hellblazeerr/ratotp.git
 cd ratotp
 cargo install --path . --locked
 ```
