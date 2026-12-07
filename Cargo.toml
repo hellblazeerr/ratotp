@@ -4,6 +4,11 @@ version = "0.1.0"
 edition = "2024"
 description = "Offline encrypted TOTP authenticator"
 license = "MIT"
+authors = ["Constantine"]
+repository = "https://github.com/hellblazeerr/ratotp"
+readme = "README.md"
+keywords = ["totp", "otp", "authenticator", "tui", "security"]
+categories = ["command-line-utilities", "cryptography"]
 
 [dependencies]
 anyhow = "1"
